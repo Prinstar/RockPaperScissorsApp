@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="@drawable/screen_bg">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rock Paper Scissors"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Player Name" />
+
+        <EditText
+            android:id="@+id/etPlayerName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your name" />
+
+        <Button
+            android:id="@+id/btnSaveName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Name"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome!"
+            android:textSize="20sp"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:id="@+id/tvStats"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Wins: 0 | Losses: 0 | Draws: 0 | Played: 0"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvComputerChoice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Computer chose: -"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Make your move!"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"
+            android:layout_gravity="center"
+            android:padding="16dp"
+            android:background="@drawable/result_box" />
+
+        <Button
+            android:id="@+id/btnRock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rock"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/game_button"
+            android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/btnPaper"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Paper"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/game_button"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnScissors"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scissors"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/game_button"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnResetStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reset Stats"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>
